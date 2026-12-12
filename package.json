@@ -27,7 +27,7 @@
 		"slim",
 		"package-manager"
 	],
-	"license": "ISC",
+	"license": "MIT",
 	"dependencies": {
 		"chalk": "^6.0.0",
 		"commander": "^15.0.0",
